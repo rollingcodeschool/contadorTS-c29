@@ -1,0 +1,13 @@
+#root{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main{
+    flex-grow: 1;
+}
+
+.color-text{
+    color: #b894f2;
+}
