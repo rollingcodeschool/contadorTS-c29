@@ -8,7 +8,7 @@ const Contador = () => {
   //let numero = 0;
 
 const saludar = (persona: string) =>{
-        console.log(`hola ${persona}`)
+        console.log(`hola ${persona} 🌎`)
 }
 
   const incrementar = () => {
