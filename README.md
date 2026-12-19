@@ -1,75 +1,109 @@
-# React + TypeScript + Vite
+# Contador React con TypeScript
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación web desarrollada con React, TypeScript y Vite para practicar los conceptos básicos de componentes, props y estado.
 
-Currently, two official plugins are available:
+## Funcionalidades
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Incrementar y disminuir un contador mediante botones.
+- Demostrar el uso de `useState` en un componente funcional.
+- Mostrar información recibida desde un componente padre mediante props.
+- Mostrar teoría y ejemplos sobre componentes de React.
+- Navegación y pie de página básicos.
+- Diseño con Bootstrap.
 
-## React Compiler
+## Tecnologías
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19
+- TypeScript
+- Vite
+- Bootstrap 5
+- ESLint
 
-## Expanding the ESLint configuration
+## Requisitos previos
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- Node.js 20 o superior
+- npm o pnpm
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Instalación
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+1. Clona el repositorio:
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+git clone https://github.com/rollingcodeschool/contadorTS-c29
+cd contadorTS-c29
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+2. Instala las dependencias:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Con npm:
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+npm install
 ```
+
+Con pnpm:
+
+```bash
+pnpm install
+```
+
+## Ejecución
+
+Con npm:
+
+```bash
+npm run dev
+```
+
+Con pnpm:
+
+```bash
+pnpm dev
+```
+
+Luego abre la dirección mostrada por Vite, normalmente `http://localhost:5173`.
+
+## Scripts disponibles
+
+| Comando | Descripción |
+| --- | --- |
+| `npm run dev` | Inicia el servidor de desarrollo. |
+| `npm run build` | Compila la aplicación y verifica TypeScript. |
+| `npm run lint` | Ejecuta ESLint sobre el proyecto. |
+| `npm run preview` | Previsualiza la compilación de producción. |
+
+Si usas pnpm, reemplaza `npm run` por `pnpm`, por ejemplo: `pnpm build`.
+
+## Estructura del proyecto
+
+```text
+07-contadorTS/
+├── public/
+│   ├── favicon.svg
+│   └── icons.svg
+├── src/
+│   ├── components/
+│   │   ├── Contador.tsx
+│   │   ├── Footer.tsx
+│   │   ├── Navbar.tsx
+│   │   └── Teoria.tsx
+│   ├── App.tsx
+│   ├── index.css
+│   └── main.tsx
+├── index.html
+├── package.json
+└── vite.config.ts
+```
+
+## Conceptos practicados
+
+- Creación de componentes funcionales.
+- Uso de `useState` para administrar el estado del contador.
+- Paso de datos con props desde `App` hacia `Teoria`.
+- Manejo de eventos con `onClick`.
+- Tipado de componentes y propiedades con interfaces de TypeScript.
+- Composición de componentes en `App`.
+
+## Autor
+
+- Emilse Arias
